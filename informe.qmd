@@ -99,3 +99,14 @@ Para repetir este informe en otro computador: abrir `TallerELSOC.Rproj`, ejecuta
 #| label: sesion
 sessionInfo()
 ```
+
+## 6. Repetido en otro computador
+Repetido por Nicolás Schongut
+
+R version 4.6.1 (2026-06-24)
+Platform: aarch64-apple-darwin23
+Running under: macOS Tahoe 26.6.2
+
+Los porcentajes obtenidos coinciden con los de las tablas publicadas
+
+Cloné el repositorio y corrí renv_::restore(), 46 paquetes ya estaban en el caché, por lo que fue la ejecución fue bastante rápida: 46 paquetes instalados en 25 milisegundos. Luego se renderizó sin mayores cambios. 
